@@ -1,0 +1,6 @@
+# compose.py and lsdj.py need only the Python standard library (3.10+).
+# render.py:
+pyboy>=2.9
+numpy
+Pillow   # optional, for --shots screenshots
+lameenc  # optional, for MP3 output
